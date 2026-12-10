@@ -105,10 +105,3 @@ subscribe the phone. Require a login on every ntfy topic.
 | Valheim | Game server image |
 | Home AI and Hermes | Full build in [Local AI Stack](https://github.com/odinn-alt/local-ai-stack) |
 | Home Assistant | HAOS image as a VM |
-
-## 11. Homelab Drop (Windows PC)
-
-A scheduled task moves anything in a drop folder on the PC to the right share, checks each file's
-size, then deletes the local copy. A small WPF window shows tiles, progress and status.
-
-**Check:** drop a small file in a subfolder; within a few minutes it is on the share and gone locally.

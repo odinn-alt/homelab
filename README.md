@@ -49,8 +49,6 @@ home automation, and a private AI stack.**
 
 - **Hardware transcoding.** Jellyfin on the CPU's Intel Quick Sync went from 0.65x to 1.47x real
   time, with no graphics card in the box.
-- **Homelab Drop.** A folder and a small desktop app on the PC: drop a file, and it is copied to the
-  right library on the server, verified file by file, then removed locally.
 - **Everything backed up nightly** (all guests, snapshots, 7 daily / 4 weekly / 3 monthly) and every
   service watched, with alerts to the phone.
 
