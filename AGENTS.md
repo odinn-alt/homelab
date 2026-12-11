@@ -6,6 +6,7 @@ private config repo and on the server itself.
 | Path | What |
 |---|---|
 | `README.md` | Front page: hardware, services, highlights |
+| `LICENSE`, `LICENSE-docs` | MIT for code, scripts and config; CC BY 4.0 for written docs |
 | `.github/workflows/gitleaks.yml` | Secret scan of the full history on every push and pull request; false positives go in `.gitleaksignore` |
 | `docs/walkthrough.md` | The build approach from bare parts, checks after each step |
 | `docs/parts.md` | Parts list: exact models, why, what was not bought. No prices |
