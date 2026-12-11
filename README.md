@@ -61,3 +61,7 @@ the approach, not a map of the live setup.
 
 Built by Odinn W. McLoughlin with Claude (Claude Code sessions did most of the scripting and much
 of the setup over SSH, step by step with him).
+
+## License
+
+Code, scripts and config: [MIT](LICENSE). Written docs: [CC BY 4.0](LICENSE-docs).
